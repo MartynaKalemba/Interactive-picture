@@ -1,0 +1,72 @@
+
+int height = 720;
+int width = 1280;
+
+ArrayList<Gear> gears = new ArrayList<Gear>();
+void setup() {
+  size(1280, 720);
+  rectMode(CENTER);
+  colorMode(HSB, 360, 100, 100);
+  noStroke();
+  fill(189, 100, 66);
+  background(189, 100, 66);
+  fill(37, 100, 96);
+
+  int numCircles = 5;
+
+  for (int i = 0; i < numCircles; i++) {
+    gears.add(new Gear(random(0, width), random(0, height)));
+  }
+}
+
+void mousePressed() {
+  for (Gear d : gears) {
+    if (d.isMouseOver())
+    {
+      if (d.isInsideZone())
+      {
+        d.isPressed = true;
+      } else {
+        int dir = pmouseX -mouseX;
+        d.rollinfo.startRolling(dir);
+        print("Ładna dupa\n");
+      }
+
+      d.updateState();
+    }
+  }
+}
+
+void mouseDragged() {
+  for (Gear d : gears) {
+    if (d.isPressed)
+    {
+      d.setCoordinates();
+    }
+  }
+}
+
+void mouseReleased() {
+  for (Gear d : gears) {
+    d.isPressed = false;
+
+    if (d.rollinfo.isRolling)
+    {
+      int dir = pmouseX -mouseX;
+      d.rollinfo.startRolling(dir);
+    }
+  }
+}
+
+void draw() {
+  background(189, 100, 66);
+  try {
+    for (Gear d : gears) {
+      d.update();
+      d.display();
+    }
+  }
+  catch(NullPointerException e) {
+    print(e);
+  }
+}

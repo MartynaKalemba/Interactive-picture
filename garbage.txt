@@ -1,0 +1,25 @@
+  ArrayList<Gear> constructTailr(Gear g)
+  {
+    ArrayList<Gear> tail = this.staticGearTail;
+    ArrayList<Gear> nearby = gearsInRange(g);
+
+    if (nearby.isEmpty()) return tail;
+    ArrayList<Gear> toRemove = new ArrayList<>();
+    for (int i=0; i<nearby.size(); i++)
+    {
+      if (tail.contains(nearby.get(i))) {
+        toRemove.add(nearby.get(i));
+      }
+    }
+    nearby.removeAll(toRemove);
+    if (nearby.isEmpty()) return tail;
+    tail.addAll(nearby);
+
+    for (int i=0; i<nearby.size(); i++)
+    {
+      tail.addAll(constructTail(nearby.get(i)));
+    }
+
+
+    return tail;
+  }

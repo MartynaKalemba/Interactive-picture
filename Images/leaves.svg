@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 31.655454 31.572586"
+   version="1.1"
+   id="svg2"
+   width="1012.9745"
+   height="1010.3228"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2">
+    <linearGradient
+       id="swatch18">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop18" />
+    </linearGradient>
+  </defs>
+  <ellipse
+     style="fill-rule:evenodd;stroke-width:0.415625"
+     id="path13"
+     cx="12.761622"
+     cy="8.1003151"
+     rx="7.2094884"
+     ry="6.8987346" />
+  <ellipse
+     style="fill-rule:evenodd;stroke-width:0.415625"
+     id="path14"
+     cx="16.34565"
+     cy="15.434105"
+     rx="13.196678"
+     ry="11.70506" />
+  <ellipse
+     style="fill-rule:evenodd;stroke-width:0.415625"
+     id="path15"
+     cx="24.673851"
+     cy="6.1943593"
+     rx="6.2357931"
+     ry="6.1943593" />
+  <ellipse
+     style="fill-rule:evenodd;stroke-width:0.445944"
+     id="path16"
+     cx="5.0549283"
+     cy="9.5712166"
+     rx="5.0549283"
+     ry="4.8891931" />
+  <ellipse
+     style="fill-rule:evenodd;stroke-width:0.415625"
+     id="path17"
+     cx="24.922455"
+     cy="25.067474"
+     rx="6.7329988"
+     ry="6.5051131" />
+  <ellipse
+     style="fill-rule:evenodd;stroke-width:0.602754"
+     id="path18"
+     cx="8.7632561"
+     cy="23.347971"
+     rx="8.5146542"
+     ry="7.7274113" />
+</svg>
