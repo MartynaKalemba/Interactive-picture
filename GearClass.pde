@@ -11,7 +11,7 @@ enum GearState {
   IDLE, PULSING, GEAR
 };
 enum GearTreeInteractionType {
-  BASIC, COLOR, ANGLE, BRANCH, TREE_NUMBER, CHAOS
+  ANGLE, COLOR_PLUS, COLOR_MINUS, PULSATION, SHAPE, REGRESS
 }
 
 class Gear implements DyingObject {
@@ -41,8 +41,8 @@ class Gear implements DyingObject {
     rollinfo = new RollInfo();
     rollinfo.x =x;
     rollinfo.y = y;
-    this.type = getRandomType();
-    getRandomType();
+    // this.type = getRandomType();
+    // getRandomType();
     grunge = loadShape("\\Images\\Grunge.svg");
     gear.disableStyle();
     grunge.disableStyle();
@@ -178,6 +178,7 @@ class Gear implements DyingObject {
       if (isInsideZone())
       {
         isPressed = true;
+        debug();
       }
       if (!isInsideZone()) {
 
@@ -262,5 +263,6 @@ class Gear implements DyingObject {
     println("Lifetime: " + lifeTime);
     println("Current life: " + currentLife);
     println("Pressed: " + isPressed);
+    println("type: "+ type);
   }
 }

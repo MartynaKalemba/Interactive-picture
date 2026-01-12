@@ -34,20 +34,19 @@ class GearManager {
       // pobieramy ostatni element (stack → DFS)
       Gear current = stack.remove(stack.size() - 1);
 
-      // znajdź sąsiadów
+
       ArrayList<Gear> nearby = gearsInRange(current);
 
       for (Gear g : nearby)
       {
-        if (!tail.contains(g))   // jeśli nie odwiedzony
+        if (!tail.contains(g))
         {
-          tail.add(g);           // oznacz jako odwiedzony
-          stack.add(g);          // dodaj do odwiedzenia
+          tail.add(g);
+          stack.add(g);
         }
       }
     }
 
-    // nie dodawaj startu jeśli nie chcesz go w tail:
     tail.remove(start);
     this.staticGearTail = tail;
     return tail;
@@ -72,8 +71,6 @@ class GearManager {
 
     for (Gear gea : gears)
     {
-      // println("Rollling");
-      // println("Gears: ", gears.size());
       gea.rollinfo.startRolling( g.rollinfo.dir*-1, g.r*1.5);
     }
   }
